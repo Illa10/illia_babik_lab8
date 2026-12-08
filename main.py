@@ -1,0 +1,1 @@
+print("SolarPy v0.1і")
