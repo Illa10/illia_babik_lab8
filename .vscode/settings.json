@@ -1,0 +1,11 @@
+{
+  // налаштування лише для файлів Python
+  "[python]": {
+    // форматувати код розширенням Ruff
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    // форматувати під час кожного збереження (Ctrl+S)
+    "editor.formatOnSave": true
+  },
+  // Pylance перевіряє типи в базовому режимі
+  "python.analysis.typeCheckingMode": "basic"
+}
