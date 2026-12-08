@@ -3,4 +3,4 @@ def energy_kwh(power_w, hours):
 
 
 def electricity_cost(kwh, tariff_uah=4.32):
-    return kwh * tariff_uahs
+    return kwh * tariff_uah
